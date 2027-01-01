@@ -54,7 +54,7 @@ Muốn làm nhiều ảnh, bạn cứ sao chép lần lượt từng ảnh. Các
 ## Câu hỏi thường gặp
 
 **Ảnh của tôi có bị gửi lên mạng không?**
-Không. Ảnh được xử lý ngay trên máy bạn. Chương trình chỉ lên mạng để hỏi và tải bản cập nhật.
+Không. Ảnh được xử lý ngay trên máy bạn và không được gửi đi đâu.
 
 **Chương trình có can thiệp vào Zalo không?**
 Không. Chương trình chỉ nhận ảnh bạn đã sao chép. Đây không phải sản phẩm của Zalo.
