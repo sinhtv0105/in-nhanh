@@ -1,0 +1,4 @@
+InNhanhQuangCao
+bat=1
+link=https://github.com/sinhtv0105/in-nhanh
+chu_ky=701a665b8f86b6e612e11651daf3824a959e88485b88be89faad146cd55d42e7a8a74ee29e1c3f14d07fd7200f6ca0e6c77b63bc9488dead195b28b26c9bdb02
