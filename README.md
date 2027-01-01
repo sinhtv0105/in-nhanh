@@ -1,8 +1,8 @@
 # In Nhanh
 
-**In ảnh chứng từ từ Zalo mà không cần tải ảnh về máy.**
+**In hoặc lưu bản scan đẹp từ ảnh chứng từ trong Zalo, không cần tải ảnh về máy.**
 
-Bạn sao chép ảnh trong Zalo, In Nhanh tự cắt nền, nắn thẳng và làm trắng giấy như máy scan. Bạn xem lại rồi bấm **In**.
+Bạn sao chép ảnh trong Zalo, In Nhanh tự cắt nền, nắn thẳng và làm trắng giấy như máy scan. Bạn xem lại rồi in, lưu hoặc gửi lại.
 
 ### [⬇ Tải In Nhanh cho Windows](https://github.com/sinhtv0105/in-nhanh/releases/latest/download/InNhanhAI31.exe)
 
@@ -21,9 +21,14 @@ Dùng cho Windows 10 và 11 (64-bit). Không cần cài đặt, không cần đ�
 
 1. Trong Zalo trên máy tính, bấm chuột phải vào ảnh rồi chọn **sao chép**.
 2. Cửa sổ In Nhanh tự mở với ảnh đã làm đẹp.
-3. Chọn máy in, khổ giấy, số bản rồi bấm **In**.
+3. Chọn máy in, khổ giấy, số bản rồi bấm **In**. Không muốn in thì bấm **Lưu ảnh**.
 
-Muốn in nhiều ảnh, bạn cứ sao chép lần lượt từng ảnh. Các ảnh sẽ xếp thành danh sách bên phải.
+Muốn làm nhiều ảnh, bạn cứ sao chép lần lượt từng ảnh. Các ảnh sẽ xếp thành danh sách bên phải.
+
+## Lưu hoặc gửi ảnh, không cần in
+
+- **Lưu ảnh** (hoặc **Ctrl + S**): lưu thành JPG, PNG hoặc gộp vào một file PDF. Nếu bạn tích vài ảnh trong danh sách thì chỉ lưu các ảnh đó, không tích thì lưu tất cả.
+- **Chép ảnh**: chép ảnh đang xem, rồi bấm **Ctrl + V** trong Zalo để gửi bản đã làm đẹp.
 
 ## Chỉnh lại khi cần
 
@@ -44,7 +49,7 @@ Muốn in nhiều ảnh, bạn cứ sao chép lần lượt từng ảnh. Các �
 - Trải giấy phẳng, chụp nơi đủ sáng.
 - Tránh để ngón tay, kẹp giấy hoặc dòng chữ ngày giờ của ứng dụng chụp ảnh đè lên nội dung. Chương trình không xóa những thứ này.
 
-**Luôn xem lại số liệu, chữ ký và con dấu trước khi in.**
+**Luôn xem lại số liệu, chữ ký và con dấu trước khi in hoặc gửi đi.**
 
 ## Câu hỏi thường gặp
 
